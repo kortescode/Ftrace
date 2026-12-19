@@ -40,7 +40,7 @@ $(FTRACE)	:	$(FTRACE_OBJS)
 				@$(PRINT) "\033[32m*** Compilation of binary $(FTRACE) done ***\n\033[00m"
 
 $(TEST)		:	$(TEST_OBJS)
-				$(CC) $(CFLAGS) -o $(TEST) $(TEST_OBJS) $(LDFLAGS)
+				$(CC) $(CFLAGS) -no-pie -o $(TEST) $(TEST_OBJS) $(LDFLAGS)
 				@$(PRINT) "\033[32m*** Compilation of binary $(TEST) done ***\n\033[00m"
 
 clean		:
